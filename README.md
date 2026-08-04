@@ -80,6 +80,6 @@ theme: (
 
 ## Example
 
-[Source code](examples/catppuccin.typ)
+[Source code](https://github.com/evaevangelisti/appunti/blob/main/examples/catppuccin.typ)
 
-![Catppuccin Mocha](examples/catppuccin.png)
+![Catppuccin Mocha](https://raw.githubusercontent.com/evaevangelisti/appunti/main/examples/catppuccin.png)
