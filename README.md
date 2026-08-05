@@ -1,6 +1,6 @@
 # appunti
 
-A [Typst](https://typst.app/docs/) template for university lecture notes.
+A [Typst](https://typst.app) template for university lecture notes.
 
 ## Features
 
