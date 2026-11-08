@@ -12,7 +12,7 @@ A [Typst](https://typst.app) template for university lecture notes.
 ## Quick Start
 
 ```typst
-#import "@preview/appunti:0.1.0": *
+#import "@preview/appunti:0.1.1": *
 
 #show: notes.with(
     course: "Machine Learning",
@@ -84,6 +84,6 @@ Any subset of these keys is accepted; the rest keep their defaults.
 
 ## Example
 
-[Source code](https://github.com/evaevangelisti/appunti/blob/v0.1.0/examples/catppuccin.typ)
+[Source code](https://github.com/evaevangelisti/appunti/blob/v0.1.1/examples/catppuccin.typ)
 
 ![Catppuccin Mocha](https://raw.githubusercontent.com/evaevangelisti/appunti/v0.1.0/examples/catppuccin.png)

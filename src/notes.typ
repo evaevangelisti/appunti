@@ -79,7 +79,12 @@
         lang: language,
     )
 
-    set heading(numbering: "1.1")
+    set heading(numbering: (..numbers) => {
+        if numbers.pos().len() < 4 {
+            numbering("1.1", ..numbers.pos())
+        }
+    })
+
     show heading.where(level: 1): it => {
         if it.outlined {
             pagebreak(weak: true)
@@ -119,7 +124,7 @@
 
     line(length: 100%, stroke: 1pt + palette.rule)
 
-    outline()
+    outline(depth: 3)
 
     pagebreak()
 

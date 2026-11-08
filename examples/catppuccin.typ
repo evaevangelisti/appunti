@@ -1,4 +1,4 @@
-#import "@preview/appunti:0.1.0": *
+#import "@preview/appunti:0.1.1": *
 #import "@preview/catppuccin:1.1.0": catppuccin, flavors
 
 // Theme
