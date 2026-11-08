@@ -89,8 +89,11 @@
         if it.outlined {
             pagebreak(weak: true)
 
-            [#strings.chapter #counter(heading).display("1")]
-            v(1em, weak: true)
+            if it.numbering != none {
+                [#strings.chapter #counter(heading).display("1")]
+                v(1em, weak: true)
+            }
+
             text(size: 2em)[#it.body]
         } else {
             it.body
